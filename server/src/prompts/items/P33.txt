@@ -1,0 +1,21 @@
+# P33 - Reading: Blank Inference - Clause (빈칸 추론 - 구문)
+
+## Item Type Description
+P33 tests the ability to infer a missing clause or longer phrase.
+
+## Question Stem Patterns (Korean)
+- "다음 빈칸에 들어갈 말로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Complex argumentative text
+- Missing clause carries key meaning
+- 200-250 words
+
+## Correct Answer Characteristics
+- Completes argument or explanation
+- Grammatically and logically fits
+
+## Distractor Design Guidelines
+- Include clauses that contradict the passage
+- Include partially correct completions
+- Include off-topic but plausible clauses

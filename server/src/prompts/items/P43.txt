@@ -1,0 +1,25 @@
+# P43 - Reading: Sentence Insertion - High (문장 삽입 - 고난도)
+
+## Item Type Description
+P43 tests sentence insertion at high difficulty level.
+
+## Question Stem Patterns (Korean)
+- "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?"
+
+## Passage Characteristics
+- Complex passage with nuanced flow
+- Numbered positions (①②③④⑤)
+- Given sentence has subtle placement cues
+- 250-300 words
+
+## Marker Requirements
+- MUST include ①②③④⑤ insertion markers
+
+## Correct Answer Characteristics
+- Requires analysis of reference chains
+- Must understand argument structure
+
+## Distractor Design Guidelines
+- Include positions that disrupt cohesion subtly
+- Include positions based on topic only
+- Include positions that create logical gaps

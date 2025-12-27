@@ -1,0 +1,22 @@
+# P5 - Listening: Task/Action Identification (할 일 파악)
+
+## Item Type Description
+P5 tests the ability to identify what someone will do or needs to do.
+
+## Question Stem Patterns (Korean)
+- "남자/여자가 할 일로 가장 적절한 것은?"
+- "여자가 남자에게 부탁한 일로 가장 적절한 것은?"
+
+## Audio/Passage Characteristics
+- Request or discussion about tasks
+- Clear action items mentioned
+- 80-120 words when transcribed
+
+## Correct Answer Characteristics
+- The actual task agreed upon or requested
+- Specific to the person mentioned in question
+
+## Distractor Design Guidelines
+- Include tasks assigned to wrong person
+- Include tasks mentioned but rejected
+- Include tasks implied but not stated

@@ -1,0 +1,77 @@
+# Difficulty Verifier Prompt
+
+## Task
+Re-evaluate the cognitive difficulty of a completed CSAT English item and verify it matches the target.
+
+## Item to Verify
+{{item_json}}
+
+## Target Specifications
+- Target DS Range: [{{target_ds_min}} ~ {{target_ds_max}}]
+- Original Blueprint DS: {{blueprint.ds_total}}
+
+## Re-scoring Instructions
+
+Analyze the actual item and score each dimension based on what a test-taker would experience:
+
+### ID (Inference Depth) [1-5]
+Analyze the passage and question:
+- How many steps of inference are required to reach the answer?
+- Is the answer explicit, implicit, or deeply embedded?
+
+### CP (Clue Prominence) [1-5]
+Analyze where the answer clues are:
+- How obvious are the clues that lead to the correct answer?
+- Are they highlighted, clear, subtle, or hidden?
+
+### IDP (Inter-option Discrimination Power) [1-5]
+Analyze the options:
+- How difficult is it to distinguish between the options?
+- Are the differences obvious or subtle?
+
+### EX (Explicitness) [1-5]
+Analyze how the answer relates to the passage:
+- Is the answer stated directly, paraphrased, or requires interpretation?
+
+### DP (Distractor Plausibility) [1-5]
+Analyze each distractor:
+- How convincing are the wrong answers?
+- Would they attract students who partially understood?
+
+### OSD (Option Semantic Distance) [1-5]
+Analyze the semantic relationships between options:
+- Are options covering very different or very similar meanings?
+
+### NL (Negation Load) [0-3]
+Count negations in question and options:
+- How many negations must be processed?
+
+### ITL (Inference Type Load) [1-5]
+Analyze the cognitive process required:
+- What level of thinking is required (recall, comprehension, analysis, synthesis)?
+
+## DS Calculation
+DS_TOTAL = (ID × 2) + CP + IDP + EX + DP + OSD + (NL × 1.5) + ITL
+
+## Output Format (JSON)
+```json
+{
+  "id": <re-scored value>,
+  "cp": <re-scored value>,
+  "idp": <re-scored value>,
+  "ex": <re-scored value>,
+  "dp": <re-scored value>,
+  "osd": <re-scored value>,
+  "nl": <re-scored value>,
+  "itl": <re-scored value>,
+  "ds_total": <calculated total>,
+  "reasoning": "explanation of your scoring",
+  "matches_target": true/false
+}
+```
+
+## Evaluation Criteria
+- PASS if ds_total is within target range
+- PASS if ds_total is within ±2 of original blueprint
+- FAIL if ds_total is outside target range by more than 2 points
+- Note any significant discrepancies between planned and actual difficulty

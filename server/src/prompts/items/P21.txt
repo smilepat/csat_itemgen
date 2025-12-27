@@ -1,0 +1,22 @@
+# P21 - Reading: Underlined Meaning (밑줄 의미 파악)
+
+## Item Type Description
+P21 tests the ability to understand the meaning of underlined words/phrases in context.
+
+## Question Stem Patterns (Korean)
+- "밑줄 친 부분이 의미하는 바로 가장 적절한 것은?"
+- "밑줄 친 표현의 의미로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Contains figurative or contextual language
+- Underlined portion requires interpretation
+- 150-200 words
+
+## Correct Answer Characteristics
+- Captures contextual meaning, not literal
+- Reflects the author's intent
+
+## Distractor Design Guidelines
+- Include literal meanings
+- Include meanings in different contexts
+- Include partial interpretations

@@ -1,0 +1,22 @@
+# P22 - Reading: Chart/Graph Interpretation (도표 해석)
+
+## Item Type Description
+P22 tests the ability to interpret visual data and match with text.
+
+## Question Stem Patterns (Korean)
+- "다음 도표의 내용과 일치하지 않는 것은?"
+- "다음 표에 관한 설명 중 적절하지 않은 것은?"
+
+## Passage Characteristics
+- Chart, graph, or table with accompanying text
+- Multiple data points to analyze
+- 100-150 words of description
+
+## Correct Answer Characteristics
+- Accurately reflects/contradicts data
+- Requires careful data reading
+
+## Distractor Design Guidelines
+- Include misreadings of data
+- Include correct data with wrong interpretation
+- Include comparisons not shown in data

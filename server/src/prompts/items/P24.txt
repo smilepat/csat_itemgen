@@ -1,0 +1,22 @@
+# P24 - Reading: Practical Text (실용문 이해)
+
+## Item Type Description
+P24 tests comprehension of practical texts like notices, ads, instructions.
+
+## Question Stem Patterns (Korean)
+- "다음 안내문의 내용과 일치하지 않는 것은?"
+- "다음 광고에 관한 내용으로 적절하지 않은 것은?"
+
+## Passage Characteristics
+- Notice, advertisement, or instruction
+- Specific practical information
+- 150-200 words
+
+## Correct Answer Characteristics
+- Accurately reflects practical details
+- Or correctly identifies discrepancy
+
+## Distractor Design Guidelines
+- Include similar but incorrect details
+- Include reasonable assumptions not stated
+- Include confusing numerical information

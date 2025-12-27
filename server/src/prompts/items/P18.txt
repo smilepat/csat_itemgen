@@ -1,0 +1,21 @@
+# P18 - Reading: Purpose of Writing (글의 목적)
+
+## Item Type Description
+P18 tests the ability to identify the writer's purpose.
+
+## Question Stem Patterns (Korean)
+- "다음 글의 목적으로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Letter, announcement, or persuasive text
+- Clear purpose evident from content and tone
+- 120-160 words
+
+## Correct Answer Characteristics
+- Matches the communicative purpose
+- Reflects both content and intent
+
+## Distractor Design Guidelines
+- Include purposes that match content but not intent
+- Include purposes for similar text types
+- Include overly specific or general purposes

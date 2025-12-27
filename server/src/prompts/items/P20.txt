@@ -1,0 +1,36 @@
+# P20 - Main Idea / Purpose Identification
+
+## Item Type Description
+P20 tests the ability to identify the main idea, purpose, or theme of a passage.
+
+## Question Stem Patterns
+- "What is the main idea of the passage?"
+- "What is the passage mainly about?"
+- "What is the purpose of the passage?"
+- "What is the best title for the passage?"
+
+## Passage Characteristics
+- Medium length (150-200 words)
+- Clear central theme with supporting details
+- Logical paragraph structure
+- May contain examples and elaborations
+
+## Correct Answer Characteristics
+- Captures the central/most important idea
+- Neither too broad nor too narrow
+- Reflects the overall message, not just details
+
+## Distractor Design Guidelines
+- Include options that are too broad (overgeneralization)
+- Include options that are too narrow (focus on details)
+- Include options that mention concepts from the passage but miss the main point
+- Include options that are partially correct but incomplete
+
+## Difficulty Considerations
+- Lower difficulty: Clear topic sentences, obvious main idea
+- Higher difficulty: Implied main idea, multiple important points to synthesize
+
+## Common Mistakes to Avoid
+- Main idea hidden too deeply (unfair)
+- Multiple equally valid interpretations
+- Distractors that are also correct interpretations

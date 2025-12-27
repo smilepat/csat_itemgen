@@ -1,0 +1,22 @@
+# P1 - Listening: Purpose Identification (목적 파악)
+
+## Item Type Description
+P1 tests the ability to identify the speaker's purpose in a conversation or announcement.
+
+## Question Stem Patterns (Korean)
+- "대화의 목적으로 가장 적절한 것은?"
+- "남자/여자가 전화를 건 목적으로 가장 적절한 것은?"
+
+## Audio/Passage Characteristics
+- Short dialogue (80-120 words when transcribed)
+- Clear situational context
+- One main purpose embedded in conversation
+
+## Correct Answer Characteristics
+- Directly addresses the speaker's intention
+- Uses accurate paraphrase of the purpose
+
+## Distractor Design Guidelines
+- Include purposes mentioned but not the main one
+- Include plausible but unmentioned purposes
+- Include purposes that reverse the intention

@@ -1,0 +1,22 @@
+# P3 - Listening: Relationship Identification (관계 파악)
+
+## Item Type Description
+P3 tests the ability to identify the relationship between speakers.
+
+## Question Stem Patterns (Korean)
+- "두 사람의 관계로 가장 적절한 것은?"
+- "대화하는 두 사람의 관계는?"
+
+## Audio/Passage Characteristics
+- Natural dialogue with contextual clues
+- Professional or social setting indicators
+- 80-120 words when transcribed
+
+## Correct Answer Characteristics
+- Matches all contextual clues in the dialogue
+- Represents the most likely relationship
+
+## Distractor Design Guidelines
+- Include relationships that fit some but not all clues
+- Include commonly confused relationship types
+- Include relationships from similar settings

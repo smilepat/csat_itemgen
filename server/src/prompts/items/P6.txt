@@ -1,0 +1,22 @@
+# P6 - Listening: Number/Amount Identification (숫자/수량 파악)
+
+## Item Type Description
+P6 tests the ability to identify specific numerical information.
+
+## Question Stem Patterns (Korean)
+- "남자가 지불할 금액은?"
+- "여자가 주문한 수량은?"
+
+## Audio/Passage Characteristics
+- Contains multiple numbers
+- Calculations may be required
+- 80-120 words when transcribed
+
+## Correct Answer Characteristics
+- Accurate numerical answer
+- Reflects final amount after any changes
+
+## Distractor Design Guidelines
+- Include intermediate calculation values
+- Include numbers mentioned but not the answer
+- Include common calculation errors

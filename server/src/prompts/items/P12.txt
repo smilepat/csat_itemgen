@@ -1,0 +1,22 @@
+# P12 - Listening: Long Conversation Comprehension (긴 대화 이해)
+
+## Item Type Description
+P12 tests comprehension of extended conversations with multiple turns.
+
+## Question Stem Patterns (Korean)
+- "대화의 내용으로 적절하지 않은 것은?"
+- "두 사람이 언급한 내용이 아닌 것은?"
+
+## Audio/Passage Characteristics
+- Extended dialogue (140-180 words)
+- Multiple topics or details covered
+- Complex information exchange
+
+## Correct Answer Characteristics
+- Directly addressed in the conversation
+- Or correctly identified as NOT mentioned
+
+## Distractor Design Guidelines
+- Include twisted information
+- Include information from only one speaker
+- Include plausible additions

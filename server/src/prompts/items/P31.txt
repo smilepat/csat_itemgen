@@ -1,0 +1,21 @@
+# P31 - Reading: Blank Inference - Word/Phrase (빈칸 추론 - 어휘)
+
+## Item Type Description
+P31 tests the ability to infer a missing word or short phrase.
+
+## Question Stem Patterns (Korean)
+- "다음 빈칸에 들어갈 말로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Argumentative or expository text
+- Key concept missing in blank
+- 180-220 words
+
+## Correct Answer Characteristics
+- Logically completes the meaning
+- Fits contextually and thematically
+
+## Distractor Design Guidelines
+- Include contextually plausible alternatives
+- Include words that fit partially
+- Include opposite or contrasting meanings

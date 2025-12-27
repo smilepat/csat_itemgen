@@ -1,0 +1,22 @@
+# P30 - Reading: Reference/Cohesion (지칭)
+
+## Item Type Description
+P30 tests understanding of pronouns and reference.
+
+## Question Stem Patterns (Korean)
+- "밑줄 친 부분이 가리키는 대상이 나머지 넷과 다른 것은?"
+- "밑줄 친 they가 가리키는 것은?"
+
+## Passage Characteristics
+- Multiple entities with pronouns
+- Clear referential chains
+- 150-200 words
+
+## Correct Answer Characteristics
+- Correctly identifies referent
+- Or identifies the different reference
+
+## Distractor Design Guidelines
+- Include other mentioned entities
+- Include implied but not mentioned referents
+- Include confusing antecedent candidates

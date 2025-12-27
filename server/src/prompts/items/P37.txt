@@ -1,0 +1,21 @@
+# P37 - Reading: Logical Order - Complex (글의 순서 - 복합)
+
+## Item Type Description
+P37 tests logical ordering with more complex relationships.
+
+## Question Stem Patterns (Korean)
+- "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Higher difficulty than P36
+- More subtle connections
+- 220-280 words total
+
+## Correct Answer Characteristics
+- Requires understanding of argument flow
+- May involve cause-effect or contrast
+
+## Distractor Design Guidelines
+- Include orderings with subtle logical flaws
+- Include orderings that work on surface level
+- Include common misconception orderings

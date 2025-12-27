@@ -1,0 +1,22 @@
+# P28 - Reading: Vocabulary in Context (어휘)
+
+## Item Type Description
+P28 tests vocabulary knowledge in context.
+
+## Question Stem Patterns (Korean)
+- "밑줄 친 단어의 문맥상 의미로 가장 적절한 것은?"
+- "다음 빈칸에 들어갈 단어로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Context-rich passage
+- Target word crucial to meaning
+- 150-200 words
+
+## Correct Answer Characteristics
+- Fits contextually and semantically
+- Maintains passage coherence
+
+## Distractor Design Guidelines
+- Include synonyms that don't fit context
+- Include words with similar spelling/sound
+- Include words that fit some but not all context

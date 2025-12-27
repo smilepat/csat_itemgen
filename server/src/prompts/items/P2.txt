@@ -1,0 +1,22 @@
+# P2 - Listening: Opinion Identification (의견 파악)
+
+## Item Type Description
+P2 tests the ability to identify a speaker's opinion or stance on a topic.
+
+## Question Stem Patterns (Korean)
+- "남자/여자의 의견으로 가장 적절한 것은?"
+- "두 사람의 의견으로 가장 적절한 것은?"
+
+## Audio/Passage Characteristics
+- Dialogue with clear opinion expression
+- May include reasoning or examples
+- 80-120 words when transcribed
+
+## Correct Answer Characteristics
+- Accurately captures the expressed opinion
+- Matches the speaker specified in the question
+
+## Distractor Design Guidelines
+- Include opposite opinions
+- Include opinions of the wrong speaker
+- Include facts mentioned vs. opinions expressed

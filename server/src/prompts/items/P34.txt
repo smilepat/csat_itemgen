@@ -1,0 +1,21 @@
+# P34 - Reading: Blank Inference - Clause 2 (빈칸 추론 - 구문 2)
+
+## Item Type Description
+P34 is similar to P33, testing clause-level inference.
+
+## Question Stem Patterns (Korean)
+- "다음 빈칸에 들어갈 말로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Higher difficulty than P33
+- Requires synthesis of ideas
+- 200-250 words
+
+## Correct Answer Characteristics
+- Integrates with passage argument
+- Logically necessary completion
+
+## Distractor Design Guidelines
+- Include plausible but unsupported claims
+- Include tangentially related statements
+- Include statements that repeat rather than complete

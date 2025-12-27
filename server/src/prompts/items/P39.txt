@@ -1,0 +1,24 @@
+# P39 - Reading: Sentence Insertion 2 (문장 삽입 2)
+
+## Item Type Description
+P39 is similar to P38 with higher difficulty.
+
+## Question Stem Patterns (Korean)
+- "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?"
+
+## Passage Characteristics
+- More complex passage than P38
+- Insertion point less obvious
+- 200-250 words
+
+## Marker Requirements
+- MUST include ①②③④⑤ or similar markers
+
+## Correct Answer Characteristics
+- Requires careful analysis of connectors
+- May involve subtle reference chains
+
+## Distractor Design Guidelines
+- Include positions that seem plausible
+- Include positions that break reference chains
+- Include positions that create redundancy

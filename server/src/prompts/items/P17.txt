@@ -1,0 +1,21 @@
+# P17 - Listening: Set Passage (세트 지문)
+
+## Item Type Description
+P17 is part of a set with multiple questions on one passage.
+
+## Question Stem Patterns (Korean)
+- Various question types on same passage
+
+## Audio/Passage Characteristics
+- Longer passage (160-200 words)
+- Rich enough for multiple questions
+- Connected to P16 or standalone
+
+## Correct Answer Characteristics
+- Must be independently correct
+- Should not give away other answers in set
+
+## Distractor Design Guidelines
+- Maintain consistency across set
+- Avoid overlap with other questions
+- Each question tests different skill

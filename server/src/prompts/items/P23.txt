@@ -1,0 +1,22 @@
+# P23 - Reading: Content Match (내용 일치)
+
+## Item Type Description
+P23 tests the ability to identify matching or non-matching content.
+
+## Question Stem Patterns (Korean)
+- "~에 관한 다음 글의 내용과 일치하는 것은?"
+- "~에 관한 다음 글의 내용과 일치하지 않는 것은?"
+
+## Passage Characteristics
+- Informational text about a topic
+- Multiple facts or details
+- 180-220 words
+
+## Correct Answer Characteristics
+- Directly matches/contradicts passage
+- Specific and verifiable
+
+## Distractor Design Guidelines
+- Include twisted information
+- Include overgeneralizations
+- Include information not in passage

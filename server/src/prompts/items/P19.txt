@@ -1,0 +1,22 @@
+# P19 - Reading: Mood/Atmosphere (심경/분위기)
+
+## Item Type Description
+P19 tests the ability to identify the mood, atmosphere, or emotional tone.
+
+## Question Stem Patterns (Korean)
+- "다음 글에 드러난 심경/분위기로 가장 적절한 것은?"
+- "밑줄 친 부분에 나타난 'I'의 심경 변화는?"
+
+## Passage Characteristics
+- Narrative or descriptive text
+- Emotional language and imagery
+- 150-200 words
+
+## Correct Answer Characteristics
+- Accurately captures the dominant mood
+- Supported by textual evidence
+
+## Distractor Design Guidelines
+- Include opposite emotions
+- Include emotions present but not dominant
+- Include partially correct descriptions

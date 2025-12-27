@@ -1,0 +1,21 @@
+# P40 - Reading: Summary Completion (요약문 완성)
+
+## Item Type Description
+P40 tests ability to complete a summary with appropriate words.
+
+## Question Stem Patterns (Korean)
+- "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Main passage with key concepts
+- Summary sentence with two blanks
+- 200-250 words + summary
+
+## Correct Answer Characteristics
+- Words that accurately summarize
+- Pair that works together coherently
+
+## Distractor Design Guidelines
+- Include words that fit one blank but not the other
+- Include near-synonyms that miss the point
+- Include words from passage that aren't summary-level

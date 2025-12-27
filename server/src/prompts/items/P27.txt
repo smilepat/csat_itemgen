@@ -1,0 +1,21 @@
+# P27 - Reading: Gist/Summary (요지)
+
+## Item Type Description
+P27 tests the ability to identify the gist or summary of a passage.
+
+## Question Stem Patterns (Korean)
+- "다음 글의 요지로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Expository or argumentative text
+- Central message with elaboration
+- 180-220 words
+
+## Correct Answer Characteristics
+- Captures essential meaning
+- Comprehensive but concise
+
+## Distractor Design Guidelines
+- Include details vs. summary
+- Include partial summaries
+- Include overgeneralizations

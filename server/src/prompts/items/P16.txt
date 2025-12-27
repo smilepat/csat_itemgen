@@ -1,0 +1,21 @@
+# P16 - Listening: Complex Dialogue (복합 대화)
+
+## Item Type Description
+P16 tests comprehension of complex dialogues with multiple issues.
+
+## Question Stem Patterns (Korean)
+- "대화를 듣고 물음에 답하시오."
+
+## Audio/Passage Characteristics
+- Multi-turn complex dialogue
+- Problem-solving or negotiation
+- 140-180 words when transcribed
+
+## Correct Answer Characteristics
+- Based on careful listening to all turns
+- May require synthesis of information
+
+## Distractor Design Guidelines
+- Include partial understanding options
+- Include options from specific turns only
+- Include logical but unstated conclusions

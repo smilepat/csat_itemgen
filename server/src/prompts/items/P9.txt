@@ -1,0 +1,21 @@
+# P9 - Listening: Situation Response (상황 응답)
+
+## Item Type Description
+P9 tests the ability to choose an appropriate response in a given situation.
+
+## Question Stem Patterns (Korean)
+- "이 상황에서 남자/여자가 할 말로 가장 적절한 것은?"
+
+## Audio/Passage Characteristics
+- Situation description provided
+- Context for appropriate response
+- 80-120 words when transcribed
+
+## Correct Answer Characteristics
+- Pragmatically appropriate response
+- Matches social context and tone
+
+## Distractor Design Guidelines
+- Include grammatically correct but inappropriate responses
+- Include responses for similar situations
+- Include overly formal/informal responses

@@ -1,0 +1,25 @@
+# P44 - Reading: Sentence Insertion - Highest (문장 삽입 - 최고난도)
+
+## Item Type Description
+P44 is the highest difficulty sentence insertion item.
+
+## Question Stem Patterns (Korean)
+- "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?"
+
+## Passage Characteristics
+- Highly complex passage
+- Abstract or technical content
+- Multiple plausible insertion points
+- 250-300 words
+
+## Marker Requirements
+- MUST include ①②③④⑤ insertion markers
+
+## Correct Answer Characteristics
+- Only one truly correct position
+- Requires synthesis of multiple cues
+
+## Distractor Design Guidelines
+- All positions should seem plausible initially
+- Differences are subtle but definitive
+- Require careful reasoning to eliminate

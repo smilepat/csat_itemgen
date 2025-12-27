@@ -1,0 +1,21 @@
+# P26 - Reading: Claim/Assertion (주장)
+
+## Item Type Description
+P26 tests the ability to identify the author's claim or assertion.
+
+## Question Stem Patterns (Korean)
+- "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Argumentative or persuasive text
+- Clear position with supporting reasons
+- 180-220 words
+
+## Correct Answer Characteristics
+- Captures the main argument
+- Reflects the author's position
+
+## Distractor Design Guidelines
+- Include supporting points vs. main claim
+- Include opposing views mentioned
+- Include related but unstated claims

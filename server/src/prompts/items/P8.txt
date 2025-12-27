@@ -1,0 +1,22 @@
+# P8 - Listening: Content Match (내용 일치)
+
+## Item Type Description
+P8 tests the ability to identify information that matches or contradicts the audio.
+
+## Question Stem Patterns (Korean)
+- "대화의 내용과 일치하는 것은?"
+- "대화의 내용과 일치하지 않는 것은?"
+
+## Audio/Passage Characteristics
+- Multiple facts or details mentioned
+- Specific information to verify
+- 100-140 words when transcribed
+
+## Correct Answer Characteristics
+- Directly matches/contradicts audio content
+- No inference required
+
+## Distractor Design Guidelines
+- Include twisted or partial information
+- Include information not mentioned
+- Include similar-sounding alternatives

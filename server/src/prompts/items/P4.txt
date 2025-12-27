@@ -1,0 +1,22 @@
+# P4 - Listening: Visual Information (그림/도표 정보 파악)
+
+## Item Type Description
+P4 tests the ability to match spoken information with visual elements.
+
+## Question Stem Patterns (Korean)
+- "대화의 내용과 일치하는 것은?"
+- "대화를 듣고 그림에서 언급되지 않은 것을 고르시오."
+
+## Audio/Passage Characteristics
+- Description of visual elements
+- Multiple specific details to match
+- 80-120 words when transcribed
+
+## Correct Answer Characteristics
+- Matches or contradicts specific visual details
+- Based on clear statements, not inference
+
+## Distractor Design Guidelines
+- Include items that are partially mentioned
+- Include items that sound similar but differ
+- Include items that require careful listening

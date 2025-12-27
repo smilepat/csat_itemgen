@@ -1,0 +1,21 @@
+# P32 - Reading: Blank Inference - Word/Phrase 2 (빈칸 추론 - 어휘 2)
+
+## Item Type Description
+P32 is similar to P31, testing word/phrase level inference.
+
+## Question Stem Patterns (Korean)
+- "다음 빈칸에 들어갈 말로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Different topic from P31
+- Requires vocabulary and context understanding
+- 180-220 words
+
+## Correct Answer Characteristics
+- Completes logical and semantic meaning
+- Coherent with surrounding text
+
+## Distractor Design Guidelines
+- Include topic-related vocabulary
+- Include near-synonyms
+- Include common collocations that don't fit

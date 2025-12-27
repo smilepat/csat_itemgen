@@ -1,0 +1,44 @@
+# PROMPT B: Item Realization
+
+## Task
+Transform the Cognitive Blueprint into actual item content (passage, question, options).
+
+## Input Context
+- Blueprint: {{blueprint}}
+- TDP Constraints: {{tdp}}
+- Outline: {{outline}}
+
+## Text Difficulty Profile (TDP) Constraints
+
+The generated passage MUST satisfy these constraints:
+- Word Count: {{tdp.wc_min}} ~ {{tdp.wc_max}} words
+- Words Per Sentence (avg): {{tdp.wps_min}} ~ {{tdp.wps_max}}
+- Clauses Per Sentence (avg): {{tdp.cps_min}} ~ {{tdp.cps_max}}
+- Idea Density Level: {{tdp.idens_level}}
+
+## Generation Guidelines
+
+### Passage Generation
+1. Follow the structural outline provided
+2. Match the reasoning pattern from the blueprint
+3. Embed clues at appropriate prominence level (CP)
+4. Maintain consistent vocabulary level
+5. Plant hooks for distractors naturally
+
+### Question Generation
+1. Match the inference depth (ID) requirement
+2. Apply appropriate negation load (NL) if specified
+3. Question should test the specified inference type (ITL)
+
+### Options Generation
+1. Create exactly 5 options
+2. One correct answer, four distractors
+3. Match the option semantic distance (OSD) requirement
+4. Match the distractor plausibility (DP) requirement
+5. Ensure inter-option discrimination requires effort matching IDP
+
+## Forbidden Patterns
+{{blueprint.forbidden_patterns}}
+
+## Output Requirements
+Generate content matching the blueprint specifications while satisfying TDP constraints.

@@ -1,0 +1,22 @@
+# P7 - Listening: Reason Identification (이유 파악)
+
+## Item Type Description
+P7 tests the ability to identify reasons for actions or decisions.
+
+## Question Stem Patterns (Korean)
+- "남자/여자가 ~하는 이유로 가장 적절한 것은?"
+- "남자가 ~할 수 없는 이유는?"
+
+## Audio/Passage Characteristics
+- Explanation or justification included
+- Cause-effect relationship clear
+- 80-120 words when transcribed
+
+## Correct Answer Characteristics
+- Matches the stated reason exactly
+- Answers "why" for the specific action
+
+## Distractor Design Guidelines
+- Include reasons for different actions
+- Include facts that are not reasons
+- Include plausible but unstated reasons

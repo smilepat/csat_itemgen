@@ -1,0 +1,21 @@
+# P11 - Listening: Conversation Continuation (대화 이어가기)
+
+## Item Type Description
+P11 tests the ability to predict what comes next in a conversation.
+
+## Question Stem Patterns (Korean)
+- "이어질 남자/여자의 응답으로 가장 적절한 것은?"
+
+## Audio/Passage Characteristics
+- Incomplete dialogue needing continuation
+- Clear context for next response
+- 80-120 words when transcribed
+
+## Correct Answer Characteristics
+- Naturally continues the conversation
+- Addresses the previous speaker's point
+
+## Distractor Design Guidelines
+- Include topic shifts
+- Include inappropriate register
+- Include responses to different questions

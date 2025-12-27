@@ -1,0 +1,25 @@
+# P38 - Reading: Sentence Insertion (문장 삽입)
+
+## Item Type Description
+P38 tests ability to insert a given sentence in the right position.
+
+## Question Stem Patterns (Korean)
+- "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?"
+
+## Passage Characteristics
+- Passage with numbered positions (①②③④⑤)
+- Given sentence has clear logical place
+- 200-250 words
+
+## Marker Requirements
+- MUST include ①②③④⑤ or similar markers
+- Markers indicate possible insertion points
+
+## Correct Answer Characteristics
+- Position where sentence fits logically
+- Maintains text coherence
+
+## Distractor Design Guidelines
+- Include positions that work grammatically but not logically
+- Include positions near the correct one
+- Include positions that disrupt flow

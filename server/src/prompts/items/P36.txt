@@ -1,0 +1,22 @@
+# P36 - Reading: Logical Order - Introduction (글의 순서 - 도입)
+
+## Item Type Description
+P36 tests ability to arrange sentences in logical order, with given introduction.
+
+## Question Stem Patterns (Korean)
+- "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Introduction paragraph given
+- (A), (B), (C) paragraphs to order
+- Clear logical/temporal connectors
+- 220-280 words total
+
+## Correct Answer Characteristics
+- Only one logical sequence possible
+- Follows from introduction coherently
+
+## Distractor Design Guidelines
+- Include orderings that work partially
+- Include orderings that miss key connectors
+- Include orderings that seem intuitive but aren't

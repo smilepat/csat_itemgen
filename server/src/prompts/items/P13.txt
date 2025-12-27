@@ -1,0 +1,22 @@
+# P13 - Listening: Monologue Purpose (담화 목적)
+
+## Item Type Description
+P13 tests the ability to identify the purpose of a spoken monologue.
+
+## Question Stem Patterns (Korean)
+- "담화의 목적으로 가장 적절한 것은?"
+- "화자가 이 말을 하는 목적은?"
+
+## Audio/Passage Characteristics
+- Single speaker monologue
+- Announcement, instruction, or explanation
+- 120-160 words when transcribed
+
+## Correct Answer Characteristics
+- Captures the speaker's main intention
+- Matches the speech act type
+
+## Distractor Design Guidelines
+- Include secondary purposes
+- Include listener's purpose vs. speaker's
+- Include related but incorrect purposes

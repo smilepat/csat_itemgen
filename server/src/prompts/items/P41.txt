@@ -1,0 +1,56 @@
+# P41-P45 - Sentence Ordering (문장 순서 배열)
+
+## Item Type Description
+P41-P45 test the ability to arrange given sentences in logical order.
+Students are presented with a passage where 5 sentences are marked (a) through (e)
+and must determine the correct sequence.
+
+## Format Requirements
+- Main passage with introduction
+- 5 marked sentences: (a), (b), (c), (d), (e)
+- These sentences must be rearrangeable
+- One correct ordering based on logical/temporal/causal flow
+
+## Question Stem Pattern
+"주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?"
+(In English: "What is the most appropriate order of the sentences that follow the given text?")
+
+## Options Format
+Options present different orderings:
+1. (a)-(c)-(b)-(e)-(d)
+2. (b)-(a)-(d)-(c)-(e)
+3. (c)-(b)-(e)-(a)-(d)
+4. (d)-(c)-(a)-(e)-(b)
+5. (e)-(d)-(b)-(c)-(a)
+
+## Passage Characteristics
+- Complex argumentative or narrative structure
+- Clear logical connectors between sentences
+- Temporal, causal, or logical dependencies
+- Reference chains (pronouns, demonstratives, repetition)
+
+## Sentence Design Guidelines
+- Each sentence should have clear connection cues
+- Avoid sentences that could fit in multiple positions
+- Include transition words strategically
+- Create clear reference chains (this, that, such, these)
+- Include cause-effect or chronological markers
+
+## Correct Answer Determination
+- Must have ONE unambiguous correct order
+- Logical flow must be natural and clear
+- Grammatical and semantic coherence required
+
+## Distractor Design
+- Distractors should represent plausible but incorrect orderings
+- Each distractor should have some logical appeal
+- Distractors should fail on careful analysis of connectors
+
+## Difficulty Considerations
+- Lower difficulty: Obvious connectors, clear chronology
+- Higher difficulty: Subtle connections, multiple possible readings (but only one correct)
+
+## Marker Requirements
+- MUST include (a), (b), (c), (d), (e) markers
+- Markers should be at the start of each target sentence
+- Introduction paragraph should NOT have markers

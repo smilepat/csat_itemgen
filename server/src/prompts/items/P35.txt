@@ -1,0 +1,21 @@
+# P35 - Reading: Irrelevant Sentence (무관한 문장)
+
+## Item Type Description
+P35 tests the ability to identify a sentence that doesn't belong.
+
+## Question Stem Patterns (Korean)
+- "다음 글에서 전체 흐름과 관계 없는 문장은?"
+
+## Passage Characteristics
+- Coherent passage with one misfit sentence
+- Numbered sentences (①②③④⑤)
+- 200-250 words
+
+## Correct Answer Characteristics
+- Disrupts logical flow or topic
+- Doesn't contribute to main idea
+
+## Distractor Design Guidelines
+- Include transitions that seem off but aren't
+- Include detailed sentences that are relevant
+- Include sentences that repeat ideas (but are relevant)

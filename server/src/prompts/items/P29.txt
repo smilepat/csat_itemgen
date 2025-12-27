@@ -1,0 +1,22 @@
+# P29 - Reading: Grammar in Context (어법)
+
+## Item Type Description
+P29 tests grammatical knowledge in context.
+
+## Question Stem Patterns (Korean)
+- "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?"
+- "(A), (B), (C)의 각 괄호 안에서 어법에 맞는 표현은?"
+
+## Passage Characteristics
+- Passage with grammar focus points
+- Multiple grammatical structures
+- 150-200 words
+
+## Correct Answer Characteristics
+- Identifies grammatical error
+- Or selects correct grammatical form
+
+## Distractor Design Guidelines
+- Include common grammar confusions
+- Include forms that sound correct but aren't
+- Include stylistic vs. grammatical issues

@@ -1,0 +1,62 @@
+# Logic Verifier Prompt
+
+## Task
+Verify the logical validity and quality of a generated CSAT English item.
+
+## Item to Verify
+{{item_json}}
+
+## Verification Checklist
+
+### 1. Answer Uniqueness (CRITICAL)
+- Is there exactly ONE correct answer among the 5 options?
+- Can any other option also be considered correct with reasonable interpretation?
+- Is the correct answer clearly and unambiguously supported by the passage?
+- Would expert teachers agree on the correct answer?
+
+### 2. Distractor Quality
+For each distractor (wrong option):
+- Is it plausible enough to attract students who didn't understand fully?
+- Is it clearly wrong upon careful analysis?
+- Does it represent a reasonable but incorrect interpretation?
+- Is it not a "trick" or unfair option?
+
+### 3. Question-Passage Alignment
+- Does the question actually test comprehension of the passage?
+- Can the question be answered from the passage alone?
+- Are there any external knowledge requirements?
+
+### 4. Logical Consistency
+- Is the reasoning required fair and clear?
+- Are there any logical flaws in the question design?
+- Does the item test what it's supposed to test?
+
+### 5. Item Type Compliance
+- Does the item match the expected format for its type ({{p_no}})?
+- Are all required components present?
+
+## Output Format (JSON)
+```json
+{
+  "answer_unique": true/false,
+  "answer_uniqueness_explanation": "detailed explanation",
+  "distractors_assessment": [
+    {"option": 1, "plausible": true/false, "issue": "description if any"},
+    {"option": 2, "plausible": true/false, "issue": "description if any"},
+    {"option": 3, "plausible": true/false, "issue": "description if any"},
+    {"option": 4, "plausible": true/false, "issue": "description if any"},
+    {"option": 5, "plausible": true/false, "issue": "description if any"}
+  ],
+  "logic_assessment": {
+    "sound": true/false,
+    "issues": ["list of issues if any"]
+  },
+  "overall_pass": true/false
+}
+```
+
+## Evaluation Criteria
+- FAIL if answer is not unique
+- FAIL if more than one distractor has critical issues
+- FAIL if there are major logical flaws
+- PASS if all criteria are met satisfactorily

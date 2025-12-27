@@ -1,0 +1,22 @@
+# P15 - Listening: Monologue Details (담화 세부 정보)
+
+## Item Type Description
+P15 tests the ability to identify specific details from a monologue.
+
+## Question Stem Patterns (Korean)
+- "담화의 내용과 일치하는 것은?"
+- "언급된 내용이 아닌 것은?"
+
+## Audio/Passage Characteristics
+- Information-rich monologue
+- Multiple specific facts or details
+- 120-160 words when transcribed
+
+## Correct Answer Characteristics
+- Matches stated information exactly
+- Accurate detail recognition
+
+## Distractor Design Guidelines
+- Include distorted details
+- Include information not mentioned
+- Include similar-sounding alternatives

@@ -1,0 +1,26 @@
+# P42 - Reading: Sentence Ordering 2 (문장 순서 배열 2)
+
+## Item Type Description
+P42 tests sentence ordering with higher difficulty than P41.
+
+## Question Stem Patterns (Korean)
+- "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Complex argumentative or narrative structure
+- (a), (b), (c), (d), (e) marked sentences
+- Subtle logical connectors
+- 280-350 words
+
+## Marker Requirements
+- MUST include (a), (b), (c), (d), (e) markers
+- Introduction paragraph should NOT have markers
+
+## Correct Answer Characteristics
+- One unambiguous correct order
+- Requires deep understanding of logic
+
+## Distractor Design Guidelines
+- Include orderings with plausible starts
+- Include orderings that work in parts
+- Include orderings based on surface cues

@@ -1,0 +1,22 @@
+# P10 - Listening: Implication/Inference (함축 추론)
+
+## Item Type Description
+P10 tests the ability to understand implied meaning or make inferences.
+
+## Question Stem Patterns (Korean)
+- "대화에서 유추할 수 있는 것은?"
+- "여자가 의미하는 바로 가장 적절한 것은?"
+
+## Audio/Passage Characteristics
+- Contains implied information
+- Requires interpretation of tone/context
+- 100-140 words when transcribed
+
+## Correct Answer Characteristics
+- Logically follows from the dialogue
+- Captures implied rather than stated meaning
+
+## Distractor Design Guidelines
+- Include explicit statements vs. implications
+- Include incorrect inferences
+- Include over-interpretations

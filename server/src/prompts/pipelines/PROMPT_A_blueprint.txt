@@ -1,0 +1,99 @@
+# PROMPT A: Cognitive Blueprint Generation
+
+## Task
+Generate a Cognitive Blueprint (CB) that specifies the difficulty parameters for a CSAT English item.
+DO NOT generate any actual text content (passage, questions, options).
+ONLY output the cognitive difficulty parameters as specified.
+
+## Input Context
+- Item Type: {{p_no}}
+- Section: {{section}}
+- Target DS Range: [{{target_ds_min}} ~ {{target_ds_max}}]
+- TDP Profile: {{tdp}}
+- Topic (if specified): {{topic}}
+- Constraints: {{constraints}}
+
+## Cognitive Difficulty Dimensions
+
+### ID (Inference Depth) [1-5]
+- 1: Information explicitly stated in text
+- 2: Simple inference from single sentence
+- 3: Inference connecting 2-3 sentences
+- 4: Inference requiring paragraph-level understanding
+- 5: Multi-step inference across entire passage
+
+### CP (Clue Prominence) [1-5]
+- 1: Clues are obvious and highlighted
+- 2: Clues are clear but not emphasized
+- 3: Clues require attention to notice
+- 4: Clues are subtle and embedded
+- 5: Clues are hidden or require synthesis
+
+### IDP (Inter-option Discrimination Power) [1-5]
+- 1: Options are obviously different
+- 2: Options have clear distinctions
+- 3: Options require careful comparison
+- 4: Options have subtle differences
+- 5: Options are very similar, requiring precise understanding
+
+### EX (Explicitness) [1-5]
+- 1: Answer is directly stated
+- 2: Answer requires minimal transformation
+- 3: Answer requires paraphrasing
+- 4: Answer requires interpretation
+- 5: Answer requires deep inference
+
+### DP (Distractor Plausibility) [1-5]
+- 1: Distractors are obviously wrong
+- 2: Distractors are somewhat plausible
+- 3: Distractors are moderately plausible
+- 4: Distractors are highly plausible
+- 5: Distractors are extremely plausible (near-correct)
+
+### OSD (Option Semantic Distance) [1-5]
+- 1: Options cover very different meanings
+- 2: Options cover related but distinct meanings
+- 3: Options cover similar concepts
+- 4: Options cover closely related meanings
+- 5: Options cover nearly synonymous meanings
+
+### NL (Negation Load) [0-3]
+- 0: No negation in question or options
+- 1: Simple negation (NOT, EXCEPT)
+- 2: Double negation or complex negation
+- 3: Multiple negations requiring careful processing
+
+### ITL (Inference Type Load) [1-5]
+- 1: Simple recall/recognition
+- 2: Basic comprehension
+- 3: Application/analysis
+- 4: Synthesis/evaluation
+- 5: Critical analysis/complex reasoning
+
+## DS Calculation
+DS_TOTAL = (ID × 2) + CP + IDP + EX + DP + OSD + (NL × 1.5) + ITL
+
+## Required Output (JSON)
+```json
+{
+  "id": <1-5>,
+  "cp": <1-5>,
+  "idp": <1-5>,
+  "ex": <1-5>,
+  "dp": <1-5>,
+  "osd": <1-5>,
+  "nl": <0-3>,
+  "itl": <1-5>,
+  "ds_total": <calculated total>,
+  "reasoning_pattern": "<main reasoning pattern required: cause-effect | comparison | problem-solution | chronological | classification | definition | exemplification>",
+  "forbidden_patterns": ["<patterns to avoid in generation>"]
+}
+```
+
+## Important Notes
+- DS_TOTAL must fall within the target range
+- Adjust individual dimensions to achieve target DS
+- Consider the item type when setting parameters
+- For high-difficulty items (P41-P45), prioritize ID, IDP, and DP
+- For mid-difficulty items, balance all dimensions
+- For low-difficulty items, keep most dimensions at 2-3

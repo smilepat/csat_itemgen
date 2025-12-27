@@ -1,0 +1,22 @@
+# P45 - Reading: Long Passage Comprehension (장문 독해)
+
+## Item Type Description
+P45 tests comprehension of a long passage, often part of a set.
+
+## Question Stem Patterns (Korean)
+- "다음 글의 내용을 한 문장으로 요약하고자 한다..."
+- "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?"
+
+## Passage Characteristics
+- Long, complex passage (300-400 words)
+- May be part of 2-3 question set
+- Rich content for multiple question types
+
+## Correct Answer Characteristics
+- Depends on specific question type
+- Requires understanding of whole passage
+
+## Distractor Design Guidelines
+- Consistent with passage complexity
+- Test deep comprehension
+- Avoid giving away other answers in set

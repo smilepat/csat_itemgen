@@ -1,0 +1,22 @@
+# P14 - Listening: Monologue Topic (담화 주제)
+
+## Item Type Description
+P14 tests the ability to identify the main topic of a monologue.
+
+## Question Stem Patterns (Korean)
+- "담화의 주제로 가장 적절한 것은?"
+- "화자가 주로 말하고 있는 것은?"
+
+## Audio/Passage Characteristics
+- Single speaker on a specific topic
+- Clear central theme
+- 120-160 words when transcribed
+
+## Correct Answer Characteristics
+- Accurately captures the main topic
+- Comprehensive but not overly broad
+
+## Distractor Design Guidelines
+- Include subtopics
+- Include related but different topics
+- Include overly broad generalizations
