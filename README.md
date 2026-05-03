@@ -1,3 +1,10 @@
+> 📦 **Archived 2026-05-03** — Tier 3-B (CSAT 문항 생성기 lineage)
+> **시도 단계**: Claude Code + VS Code 첫 시도 (2025-12-27)
+> **재사용 가능 자산**: TDP/CB/DS 개념 정립. Google Sheets DB. EBS-demo의 criteria-engine 설계에 개념 영향
+> **현재 코어**: [EBS-demo](https://github.com/smilepat/EBS-demo) (Next.js 16 + Firestore + criteria-engine)
+> **Unarchive**: `gh repo unarchive smilepat/<name>`
+
+---
 # CSAT Item Generation System (수능 영어 문항 생성 시스템)
 
 Google Sheets를 "DB"로 사용하는 수능 영어 문항 자동 생성 웹앱입니다.
